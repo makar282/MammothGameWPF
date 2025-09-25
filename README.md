@@ -4,6 +4,7 @@
 **Технология:** WPF  
 **Архитектура:** MVC  
 **Применяемые шаблоны проектирования:** минимум два  
+<img width="1093" height="615" alt="image" src="https://github.com/user-attachments/assets/16e7e31f-31ad-4496-96e1-f283f3847337" />
 
 ## Описание проекта
 
